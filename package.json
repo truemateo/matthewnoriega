@@ -1,0 +1,43 @@
+{
+  "name": "matthew-noriega-portfolio",
+  "version": "1.0.0",
+  "description": "A modern, responsive portfolio website showcasing academic achievements, professional experience, and leadership roles.",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "build": "echo 'No build process needed for static site'",
+    "dev": "npx live-server --port=3000 --open=/index.html"
+  },
+  "keywords": [
+    "portfolio",
+    "website",
+    "responsive",
+    "html",
+    "css",
+    "javascript",
+    "wharton",
+    "mckinsey",
+    "nasa"
+  ],
+  "author": {
+    "name": "Matthew Noriega",
+    "email": "noriega@wharton.upenn.edu",
+    "url": "https://linkedin.com/in/matthew-n-2004"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/portfolio.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/portfolio/issues"
+  },
+  "homepage": "https://matthew-noriega-portfolio.vercel.app",
+  "devDependencies": {
+    "live-server": "^1.2.2",
+    "serve": "^14.2.1"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
